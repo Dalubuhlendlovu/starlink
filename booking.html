@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Setup | Starlink Zimbabwe</title>
+    <meta
+      name="description"
+      content="Book a high-speed internet hardware setup or Starlink installation in Zimbabwe."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              night: '#050505',
+              panel: '#101010',
+              line: '#1a1a1a',
+              soft: '#f5f5f5',
+              muted: '#a9a9a9',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background:
+          radial-gradient(circle at 50% 30%, rgba(255,255,255,0.08), transparent 18%),
+          radial-gradient(circle at 18% 25%, rgba(255,255,255,0.04), transparent 12%),
+          radial-gradient(circle at 80% 18%, rgba(255,255,255,0.05), transparent 16%),
+          radial-gradient(circle at 70% 72%, rgba(255,255,255,0.04), transparent 14%),
+          #000000;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image:
+          radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.2px 1.2px at 28% 18%, rgba(255,255,255,0.7), transparent),
+          radial-gradient(1.5px 1.5px at 43% 30%, rgba(255,255,255,0.8), transparent),
+          radial-gradient(1px 1px at 64% 22%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.4px 1.4px at 76% 26%, rgba(255,255,255,0.65), transparent),
+          radial-gradient(1.1px 1.1px at 88% 18%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.3px 1.3px at 18% 70%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1px 1px at 52% 72%, rgba(255,255,255,0.6), transparent),
+          radial-gradient(1.2px 1.2px at 70% 68%, rgba(255,255,255,0.7), transparent),
+          radial-gradient(1.6px 1.6px at 88% 58%, rgba(255,255,255,0.75), transparent);
+        opacity: 0.8;
+      }
+
+      .starlink-mark {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .rounded-corner {
+        border-radius: 18px;
+      }
+    </style>
+  </head>
+  <body class="bg-night text-white antialiased selection:bg-white selection:text-black">
+    <header class="border-b border-white/10 bg-night/80 backdrop-blur-md">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 lg:px-10">
+        <a href="index.html" class="flex items-center gap-3" aria-label="Starlink Zimbabwe home">
+          <div class="h-12 w-12 lg:h-16 lg:w-16">
+            <img src="starlink-logo-01.png" alt="Starlink Zimbabwe" class="starlink-mark" />
+          </div>
+          <div class="text-2xl font-black tracking-[0.12em] text-white lg:text-4xl">STARLINK</div>
+        </a>
+
+        <a href="index.html" class="rounded-corner border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white hover:text-black">
+          Back home
+        </a>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-6 py-16 lg:px-10">
+      <div class="rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:p-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/55">Booking details</p>
+        <h1 class="mt-3 text-3xl font-black tracking-[-0.05em] text-white sm:text-5xl">Reserve your installation appointment</h1>
+        <p class="mt-4 max-w-2xl text-base leading-7 text-white/65">
+          Share a few details and we’ll confirm availability, recommended hardware placement, and the next steps for your installation.
+        </p>
+
+        <form class="mt-10 grid gap-6 md:grid-cols-2">
+          <div>
+            <label class="mb-2 block text-sm font-medium text-white/75">Full name</label>
+            <input type="text" class="w-full rounded-2xl border border-white/10 bg-[#0b0b0b] px-4 py-3 text-white outline-none ring-0 placeholder:text-white/30" placeholder="Your name" />
+          </div>
+
+          <div>
+            <label class="mb-2 block text-sm font-medium text-white/75">Phone number</label>
+            <input type="tel" class="w-full rounded-2xl border border-white/10 bg-[#0b0b0b] px-4 py-3 text-white outline-none ring-0 placeholder:text-white/30" placeholder="+263 ..." />
+          </div>
+
+          <div>
+            <label for="service-package" class="mb-2 block text-sm font-medium text-white/75">Service package</label>
+            <select id="service-package" class="w-full rounded-2xl border border-white/10 bg-[#0b0b0b] px-4 py-3 text-white outline-none">
+              <option>Basic Setup</option>
+              <option>Standard Kit Installation</option>
+              <option>Business Priority Support</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="mb-2 block text-sm font-medium text-white/75">Location</label>
+            <input type="text" class="w-full rounded-2xl border border-white/10 bg-[#0b0b0b] px-4 py-3 text-white outline-none placeholder:text-white/30" placeholder="Harare, Bulawayo, etc." />
+          </div>
+
+          <div class="md:col-span-2">
+            <label class="mb-2 block text-sm font-medium text-white/75">Installation notes</label>
+            <textarea rows="5" class="w-full rounded-2xl border border-white/10 bg-[#0b0b0b] px-4 py-3 text-white outline-none placeholder:text-white/30" placeholder="Tell us about your property, mounting requirements, or connectivity concerns."></textarea>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div class="text-sm text-white/60">Priority service: <span class="font-semibold text-white">$390 USD</span></div>
+            <a
+              href='https://www.paynow.co.zw/Payment/BillPaymentLink/?q=aWQ9MjY1MzMmYW1vdW50PTM5MC4wMCZhbW91bnRfcXVhbnRpdHk9MS4wMCZsPTE%3d'
+              target='_blank'
+              rel='noopener noreferrer'
+              class="inline-flex items-center justify-center rounded-corner bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-neutral-200"
+            >
+              Pay Now
+            </a>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

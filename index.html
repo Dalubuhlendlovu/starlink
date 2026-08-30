@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starlink Zimbabwe | Internet Hardware & Installation</title>
+    <meta
+      name="description"
+      content="High-speed internet hardware setup and Starlink satellite installation services in Zimbabwe."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            boxShadow: {
+              glow: '0 0 30px rgba(255,255,255,0.08)',
+            },
+            colors: {
+              night: '#050505',
+              panel: '#101010',
+              line: '#1a1a1a',
+              soft: '#f5f5f5',
+              muted: '#a9a9a9',
+              accent: '#d9d9d9',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background:
+          radial-gradient(circle at 50% 30%, rgba(255,255,255,0.08), transparent 18%),
+          radial-gradient(circle at 18% 25%, rgba(255,255,255,0.04), transparent 12%),
+          radial-gradient(circle at 80% 18%, rgba(255,255,255,0.05), transparent 16%),
+          radial-gradient(circle at 70% 72%, rgba(255,255,255,0.04), transparent 14%),
+          #000000;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image:
+          radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.2px 1.2px at 28% 18%, rgba(255,255,255,0.7), transparent),
+          radial-gradient(1.5px 1.5px at 43% 30%, rgba(255,255,255,0.8), transparent),
+          radial-gradient(1px 1px at 64% 22%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.4px 1.4px at 76% 26%, rgba(255,255,255,0.65), transparent),
+          radial-gradient(1.1px 1.1px at 88% 18%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1.3px 1.3px at 18% 70%, rgba(255,255,255,0.75), transparent),
+          radial-gradient(1px 1px at 52% 72%, rgba(255,255,255,0.6), transparent),
+          radial-gradient(1.2px 1.2px at 70% 68%, rgba(255,255,255,0.7), transparent),
+          radial-gradient(1.6px 1.6px at 88% 58%, rgba(255,255,255,0.75), transparent);
+        opacity: 0.8;
+      }
+
+      .hero-glow {
+        background: radial-gradient(circle at center, rgba(255,255,255,0.09), rgba(0,0,0,0) 62%);
+      }
+
+      .starlink-mark {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .logo-wrap {
+        filter: drop-shadow(0 18px 24px rgba(255, 255, 255, 0.08));
+      }
+
+      .rounded-corner {
+        border-radius: 18px;
+      }
+
+      .paynow-button {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body class="bg-night text-white antialiased selection:bg-white selection:text-black">
+    <div class="min-h-screen">
+      <header class="sticky top-0 z-20 border-b border-white/10 bg-night/80 backdrop-blur-md">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 lg:px-10">
+          <a href="#top" class="flex items-center gap-3" aria-label="Starlink Zimbabwe home">
+            <div class="logo-wrap h-12 w-12 lg:h-16 lg:w-16">
+              <img src="starlink-logo-01.png" alt="Starlink Zimbabwe" class="starlink-mark" />
+            </div>
+            <div class="text-2xl font-black tracking-[0.12em] text-white lg:text-4xl">STARLINK</div>
+          </a>
+
+          <div class="hidden items-center gap-10 text-sm font-medium text-white/75 md:flex">
+            <a href="#services" class="transition hover:text-white">Services</a>
+            <a href="#pricing" class="transition hover:text-white">Pricing</a>
+            <a href="#contact" class="transition hover:text-white">Contact</a>
+          </div>
+
+          <a
+            href="booking.html"
+            class="rounded-corner border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white hover:text-black"
+          >
+            Book a setup
+          </a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="mx-auto max-w-6xl px-6 pb-16 pt-10 lg:px-10 lg:pb-24 lg:pt-16">
+          <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+            <div>
+              <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
+                Zimbabwe satellite connectivity
+              </div>
+
+              <h1 class="max-w-xl text-4xl font-black leading-none tracking-[-0.06em] text-white sm:text-5xl lg:text-7xl">
+                High-speed internet hardware setup and satellite installation.
+              </h1>
+
+              <p class="mt-6 max-w-lg text-base leading-7 text-white/70 sm:text-lg">
+                Fast, reliable Starlink-ready hardware installation for homes, remote offices, and businesses across Zimbabwe.
+                We help you get connected with clean setups, tested performance, and support that keeps you online.
+              </p>
+
+              <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+                <a
+                  href="#pricing"
+                  class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-neutral-200"
+                >
+                  View packages
+                </a>
+                <a
+                  href="booking.html"
+                  class="inline-flex items-center justify-center rounded-corner border border-white/15 bg-white/5 px-6 py-3 text-sm font-bold text-white transition hover:border-white/40 hover:bg-white/10"
+                >
+                  Pay for installation
+                </a>
+              </div>
+
+              <div class="mt-10 grid max-w-md grid-cols-3 gap-4 text-left">
+                <div>
+                  <div class="text-2xl font-black text-white">24/7</div>
+                  <div class="text-xs uppercase tracking-[0.18em] text-white/50">Support</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-black text-white">100+</div>
+                  <div class="text-xs uppercase tracking-[0.18em] text-white/50">Installations</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-black text-white">99%</div>
+                  <div class="text-xs uppercase tracking-[0.18em] text-white/50">Uptime</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative flex items-center justify-center">
+              <div class="hero-glow absolute inset-8 rounded-full blur-3xl"></div>
+              <div class="relative flex w-full max-w-[680px] items-center justify-center overflow-hidden rounded-full border border-white/10 bg-[#0a0a0a] px-8 py-12 shadow-glow">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,255,255,0.06),_transparent_68%)]"></div>
+                <img src="starlink-logo-01.png" alt="Starlink logo" class="relative z-10 w-full max-w-[560px] object-contain" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" class="mx-auto max-w-6xl px-6 py-20 lg:px-10">
+          <div class="mb-10 flex items-end justify-between gap-4">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/55">Our services</p>
+              <h2 class="mt-3 text-3xl font-black tracking-[-0.05em] text-white sm:text-4xl">Built for homes, offices, and field sites.</h2>
+            </div>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <div class="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <div class="mb-4 inline-flex rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/70">
+                Setup
+              </div>
+              <h3 class="text-2xl font-bold text-white">Installation</h3>
+              <p class="mt-4 text-sm leading-7 text-white/65">
+                Site assessment, dish placement, mounting, router setup, and a performance check to make sure you get the best signal.
+              </p>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <div class="mb-4 inline-flex rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/70">
+                Network
+              </div>
+              <h3 class="text-2xl font-bold text-white">Wi-Fi Design</h3>
+              <p class="mt-4 text-sm leading-7 text-white/65">
+                Optimized home or office Wi-Fi coverage using mesh, router placement, cabling, and signal balancing for everyday speed.
+              </p>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <div class="mb-4 inline-flex rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-white/70">
+                Support
+              </div>
+              <h3 class="text-2xl font-bold text-white">Priority Help</h3>
+              <p class="mt-4 text-sm leading-7 text-white/65">
+                Troubleshooting, maintenance, and fast response support for connectivity issues, outages, and ongoing service optimisation.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="pricing" class="mx-auto max-w-6xl px-6 py-20 lg:px-10">
+          <div class="mb-10 text-center">
+            <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/55">Pricing</p>
+            <h2 class="mt-3 text-3xl font-black tracking-[-0.05em] text-white sm:text-4xl">Choose the package that fits your setup.</h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <article class="flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <div class="text-sm uppercase tracking-[0.2em] text-white/55">Basic</div>
+              <h3 class="mt-4 text-3xl font-black text-white">Setup</h3>
+              <div class="mt-4 flex items-end gap-2">
+                <span class="text-4xl font-black text-white">$120</span>
+                <span class="pb-1 text-sm text-white/55">USD</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-white/70">
+                <li>• Site evaluation</li>
+                <li>• Dish placement guidance</li>
+                <li>• Router configuration</li>
+                <li>• Basic connectivity test</li>
+              </ul>
+              <a href="booking.html" class="mt-8 inline-flex items-center justify-center rounded-corner border border-white/15 bg-white/5 px-5 py-3 text-sm font-bold text-white transition hover:bg-white hover:text-black">Choose Basic</a>
+            </article>
+
+            <article class="relative flex flex-col rounded-3xl border border-white/20 bg-white p-6 text-black shadow-glow">
+              <div class="absolute right-5 top-5 rounded-full bg-black px-2 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-white">Popular</div>
+              <div class="text-sm uppercase tracking-[0.2em] text-black/60">Standard</div>
+              <h3 class="mt-4 text-3xl font-black">Kit</h3>
+              <div class="mt-4 flex items-end gap-2">
+                <span class="text-4xl font-black">$220</span>
+                <span class="pb-1 text-sm text-black/60">USD</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-black/75">
+                <li>• Full hardware installation</li>
+                <li>• Mounting and alignment</li>
+                <li>• Router + mesh setup</li>
+                <li>• 1-month support check-in</li>
+              </ul>
+              <a href="booking.html" class="mt-8 inline-flex items-center justify-center rounded-corner bg-black px-5 py-3 text-sm font-bold text-white transition hover:bg-neutral-800">Choose Standard</a>
+            </article>
+
+            <article class="flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <div class="text-sm uppercase tracking-[0.2em] text-white/55">Business</div>
+              <h3 class="mt-4 text-3xl font-black text-white">Priority</h3>
+              <div class="mt-4 flex items-end gap-2">
+                <span class="text-4xl font-black text-white">$390</span>
+                <span class="pb-1 text-sm text-white/55">USD</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-white/70">
+                <li>• Business-grade installation</li>
+                <li>• Dedicated troubleshooting</li>
+                <li>• Network optimisation</li>
+                <li>• Priority remote support</li>
+              </ul>
+              <a href="booking.html" class="mt-8 inline-flex items-center justify-center rounded-corner border border-white/15 bg-white/5 px-5 py-3 text-sm font-bold text-white transition hover:bg-white hover:text-black">Choose Priority</a>
+            </article>
+          </div>
+        </section>
+
+        <section id="checkout" class="mx-auto max-w-5xl px-6 py-20 lg:px-10">
+          <div class="rounded-[2rem] border border-white/10 bg-white/[0.03] p-6 shadow-glow sm:p-8 lg:p-10">
+            <div class="grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-center">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/55">Secure checkout</p>
+                <h2 class="mt-3 text-3xl font-black tracking-[-0.05em] text-white sm:text-4xl">Pay for your service using PayNow.</h2>
+                <p class="mt-4 max-w-xl text-base leading-7 text-white/65">
+                  Choose your package and complete payment securely. Once received, we will confirm your installation slot and share the next steps.
+                </p>
+              </div>
+
+              <div class="rounded-3xl border border-white/10 bg-[#0a0a0a] p-5">
+                <div class="mb-4 flex items-center justify-between text-sm text-white/60">
+                  <span>Selected package</span>
+                  <span class="font-semibold text-white">Business Priority</span>
+                </div>
+                <div class="mb-6 flex items-end justify-between border-b border-white/10 pb-4">
+                  <span class="text-3xl font-black text-white">$390</span>
+                  <span class="text-sm text-white/55">USD</span>
+                </div>
+
+                <a
+                  href='https://www.paynow.co.zw/Payment/BillPaymentLink/?q=aWQ9MjY1MzMmYW1vdW50PTM5MC4wMCZhbW91bnRfcXVhbnRpdHk9MS4wMCZsPTE%3d'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  class="block overflow-hidden rounded-xl border border-white/10 bg-white/5 transition hover:bg-white/10"
+                  aria-label="Pay now via PayNow"
+                >
+                  <img
+                    src='https://www.paynow.co.zw/Content/Buttons/Medium_buttons/button_pay-now_medium.png'
+                    class='paynow-button'
+                    alt='PayNow'
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact" class="border-t border-white/10 bg-[#060606]">
+        <div class="mx-auto grid max-w-6xl gap-8 px-6 py-10 text-sm text-white/60 md:grid-cols-3 lg:px-10">
+          <div>
+            <div class="mb-3 flex items-center gap-3">
+              <div class="h-9 w-9 overflow-hidden rounded-md">
+                <img src="starlink-logo-01.png" alt="Starlink" class="h-full w-full object-contain" />
+              </div>
+              <div class="text-xl font-black tracking-[0.12em] text-white">STARLINK</div>
+            </div>
+            <p class="mt-3 leading-6">Local internet hardware setup and satellite installation services in Zimbabwe.</p>
+          </div>
+
+          <div>
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-white/45">Legal</p>
+            <p class="leading-6">
+              Independent business operation. We are an independent local service provider and are not affiliated with or sponsored by Starlink or SpaceX.
+            </p>
+          </div>
+
+          <div>
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-white/45">Contact</p>
+            <ul class="space-y-2 leading-6">
+              <li>📍 Harare, Zimbabwe</li>
+              <li>📞 +263 71 000 0000</li>
+              <li>✉️ hello@starlinkzim.co.zw</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-white/10">
+          <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 text-xs uppercase tracking-[0.15em] text-white/45 lg:px-10">
+            <span>© 2026 Starlink Zimbabwe</span>
+            <span>All rights reserved</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
